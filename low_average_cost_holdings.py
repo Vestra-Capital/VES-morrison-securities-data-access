@@ -32,8 +32,8 @@ ENDPOINT_PATH: str = "/equityholdings/v1"
 # Full request URL composed from shared base host and endpoint path.
 API_URL: str = BASE_URL + ENDPOINT_PATH
 
-# Account Number for testing
-ACCOUNT_NUMBER: Optional[str] = "1102495"
+# Account Number for testing (None to include all accounts)
+ACCOUNT_NUMBER: Optional[str] = None
 
 # Threshold: match holdings whose averageCost is exactly zero (e.g. "0E-10").
 AVERAGE_COST_THRESHOLD: float = 0.0
